@@ -1,0 +1,3 @@
+CREATE SCHEMA IF NOT EXISTS auth_schema;
+CREATE SCHEMA IF NOT EXISTS wallet_schema;
+CREATE SCHEMA IF NOT EXISTS lending_schema;
